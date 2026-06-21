@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <!-- Tailwind CSS CDN for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-stone-100 text-stone-800 font-mono p-6 md:p-12">
+
+    <!-- Main Grid Container -->
+    <main class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- TILE 1: ABOUT ME (Spans 2 columns on desktop) -->
+        <div class="md:col-span-2 bg-yellow-200 border-4 border-black p-6 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between">
+            <div>
+                <span class="bg-black text-white text-xs px-2 py-1 rounded uppercase font-bold tracking-wider">2nd Sem CSE Student</span>
+                <h1 class="text-4xl font-extrabold mt-4 mb-2">NAMASTE, I'M VASKAR KARKI! 👋</h1>
+                <p class="text-lg leading-relaxed"></p>
+                    I'm a computer science engineering undergrad who loves building things that cross the boundary between hardware and software. Currently breaking and fixing things.
+                </p>
+            </div>
+            <div class="mt-6 text-sm font-bold text-stone-600">Based in Changunarayan,Bhaktapur</div>
+        </div>
+
+        <!-- TILE 2: SKILLS/TECH STACK -->
+        <div class="bg-cyan-200 border-4 border-black p-6 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+            <h2 class="text-xl font-bold border-b-2 border-black pb-2 uppercase">My Toolkit 🛠️</h2>
+            <div class="flex flex-wrap gap-2 mt-4">
+                <span class="bg-white border-2 border-black px-3 py-1 rounded text-sm font-bold">C/C++</span>
+                <span class="bg-white border-2 border-black px-3 py-1 rounded text-sm font-bold">Arduino IDE</span>
+                <span class="bg-white border-2 border-black px-3 py-1 rounded text-sm font-bold">HTML & CSS</span>
+                <span class="bg-white border-2 border-black px-3 py-1 rounded text-sm font-bold">Git/GitHub</span>
+                
+            </div>
+        </div>
+
+        <!-- TILE 3: FEATURED PROJECT - THE CAR (Spans 2 columns on desktop) -->
+        <div class="md:col-span-2 bg-orange-200 border-4 border-black p-6 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
+            <div class="flex justify-between items-start">
+                <h3 class="text-2xl font-bold uppercase"> ESP & Arduino Group Car</h3>
+                <span class="bg-emerald-400 border-2 border-black text-xs font-bold px-2 py-1 rounded">Hardware + IoT</span>
+            </div>
+            <p class="mt-4 text-stone-700">
+                Built a robotic vehicle utilizing an ESP microcontroller and Arduino programming. Configured low-level logic, handled sensor inputs, and managed team workflows to bring physical hardware to life.
+            </p>
+            <div class="mt-6 flex gap-4">
+                <a href="#" class="bg-black text-white px-4 py-2 rounded text-sm font-bold hover:bg-stone-800 transition shadow-[2px_2px_0px_0px_rgba(0,0,0,0.4)]">View on GitHub →</a>
+            </div>
+        </div>
+
+        <!-- TILE 4: SOCIALS / LINKS -->
+        <div class="bg-purple-200 border-4 border-black p-6 rounded-xl shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] flex flex-col justify-between">
+            <h2 class="text-xl font-bold uppercase">Connect 🌐</h2>
+            <div class="flex flex-col gap-3 mt-4">
+                <a href="#" class="underline font-bold hover:text-purple-700">GitHub Profile</a>
+                <a href="#" class="underline font-bold hover:text-purple-700">LinkedIn Profile</a>
+                <a href="mailto:your@email.com" class="underline font-bold hover:text-purple-700">Email Me</a>
+            </div>
+        </div>
+
+    </main>
+
+</body>
+</html>
